@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global **Business Rules Management System (BRMS)** market is valued at approximately **$1.8B–$2.5B in 2026** (within a broader **Decision Automation & Decision Intelligence** market of **$15.7B–$20.7B**), growing at an 8%–11% CAGR. The sector is **concentrated at the top**—where legacy enterprise giants like IBM, Oracle, FICO, and Pegasystems dominate regulated banking, insurance, and government deployments—while **moderately to highly fragmented in the mid-tier and specialized segments**, with cloud-native, low-code, and DMN-focused challengers (such as Camunda, Taktile, Decisions, and InRule) competing on agility and developer experience.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Intelligent Advisor (formerly Oracle Policy Automation)](https://oracle.com)**  
-
-  Enterprise decision automation platform enabling policy analysts to author natural-language business rules, run interactive eligibility assessments, and generate auditable explanations.
-
-
-
-- **[FICO Blaze Advisor](https://fico.com)**  
-
-  Industry-standard enterprise Business Rules Management System (BRMS) widely used in financial services, insurance, and retail for high-volume credit origination, fraud detection, and pricing decisions.
-
-
-
-- **[Pega Customer Decision Hub](https://pega.com)**  
-
-  Real-time AI-powered decisioning engine combining predictive analytics, business rules, and next-best-action arbitration across customer engagement channels.
-
-
-
-- **[Camunda 8 (SaaS / Enterprise DMN)](https://camunda.com)**  
-
-  Cloud-native process orchestration and decision automation platform featuring high-throughput FEEL expression evaluation, visual DMN decision tables, and BPMN workflow integration.
-
-
-
-- **[Red Hat Decision Manager / IBM BAMOE (Enterprise Drools)](https://ibm.com)**  
-
-  Commercial enterprise distribution of Drools and Kogito providing long-term support, enterprise SLAs, and cloud-native business rule execution for mission-critical workloads.
-
-
-
-- **[InRule Decision Platform](https://inrule.com)**  
-
-  Enterprise decision platform combining a no-code business rule authoring studio, machine learning model integration, and explainable AI decisioning for regulated industries.
-
-
-
-- **[Decisions](https://decisions.com)**  
-
-  No-code business process and rules automation platform offering visual rule designers, truth tables, scoring matrices, and workflow orchestration for business users and developers.
-
-
-
-- **[Sparkling Logic SMARTS](https://sparklinglogic.com)**  
-
-  Cloud-based decision management platform featuring visual decision modeling, RedPen predictive analytics, and automated rule discovery from historical data.
-
-
-
-- **[Higson](https://higson.io)**  
-
-  High-performance enterprise business rules engine built in Java for insurance, banking, and telecoms, featuring a web-based decision table editor and ultra-low-latency evaluation.
-
-
-
-- **[Taktile](https://taktile.com)**  
-
-  Modern automated decisioning platform tailored for fintech and risk teams to build, backtest, A/B test, and deploy credit underwriting and fraud rules without engineering bottlenecks.
+| Product | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Red Hat Decision Manager / IBM BAMOE](https://ibm.com)** | Commercial enterprise distribution of Drools and Kogito providing long-term support, enterprise SLAs, and cloud-native business rule execution. | ~$62.8B annual revenue (IBM) | ~$10,000+/yr est. (VPC-based enterprise quote) | No self-serve SaaS free tier; free local prototyping via open-source Drools/Kogito & BAMOE VS Code tools, or sales-assisted PoC |
+| **[Oracle Intelligent Advisor](https://oracle.com)** | Enterprise decision automation platform enabling policy analysts to author natural-language business rules and auditable eligibility explanations. | ~$53.0B annual revenue (Oracle) | ~$50,000+/yr est. (session/agent/API quote) | No standalone self-serve trial; 30-day OCI Free Trial ($300 credits) & free offline sample models/learning paths |
+| **[FICO Blaze Advisor](https://fico.com)** | Industry-standard enterprise BRMS widely used in financial services, insurance, and retail for high-volume credit origination and fraud detection. | ~$1.7B annual revenue (FICO) | ~$150,000+/yr est. (annual enterprise license) | No public self-serve free trial; free guided demo & sales-assisted Proof of Concept (PoC) on request |
+| **[Pega Customer Decision Hub](https://pega.com)** | Real-time AI-powered decisioning engine combining predictive analytics, business rules, and next-best-action arbitration. | ~$1.5B annual revenue (Pegasystems) | ~$100,000+/yr est. (enterprise cloud/scale quote) | No direct free trial for CDH; free Pega Community Edition sandbox available for core low-code platform exploration |
+| **[Camunda 8 (SaaS / Enterprise DMN)](https://camunda.com)** | Cloud-native process orchestration and decision automation platform featuring high-throughput FEEL evaluation and visual DMN tables. | ~$200M ARR / $1B+ valuation | $0 (Free tier); paid starter from ~$49–$99/mo | 30-day free trial for cluster execution; permanently free Web Modeler (unlimited BPMN/DMN modeling, up to 5 seats, community support) |
+| **[Taktile](https://taktile.com)** | Modern automated decisioning platform tailored for fintech and risk teams to build, backtest, A/B test, and deploy credit and fraud rules. | ~$500M–$1B est. valuation ($189M raised) | ~$50,000–$100,000+/yr est. (enterprise quote) | No self-serve free trial or free tier; custom demo & sales-led onboarding/scoping required |
+| **[Decisions](https://decisions.com)** | No-code business process and rules automation platform offering visual rule designers, truth tables, scoring matrices, and workflow orchestration. | ~$15M–$58M est. ARR / ~$130M–$200M est. valuation | ~$2,000+/mo est. (tiered Bronze/Silver/Gold quote) | No self-serve free trial; custom product demo & consultation available on request |
+| **[Higson](https://higson.io)** | High-performance enterprise business rules engine built in Java for insurance, banking, and telecoms with ultra-low-latency evaluation. | ~$17.4M est. annual revenue (Decerto) | $0.63/hr (AWS PAYG) or $10,000/yr (Enterprise) | Free browser/Docker local demo; 3-month free developer license or guided PoC on request |
+| **[InRule Decision Platform](https://inrule.com)** | Enterprise decision platform combining a no-code business rule authoring studio, ML model integration, and explainable AI decisioning. | ~$10M–$15M est. ARR | ~$25,000+/yr est. (modular enterprise quote) | No self-serve freemium tier; evaluation license & PoC trial available upon sales request |
+| **[Sparkling Logic SMARTS](https://sparklinglogic.com)** | Cloud-based decision management platform featuring visual decision modeling, RedPen predictive analytics, and automated rule discovery. | ~$1.3M est. annual revenue | ~$20,000+/yr est. (enterprise quote) | Free trial & evaluation environment available upon request via official website |
 
 
 
